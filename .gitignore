@@ -1,0 +1,8 @@
+node_modules/
+dist/
+
+# esbuild 打包产物，由 src/app.js 生成（npm run/npx 见 README）
+assets/app.js
+
+.DS_Store
+*.log
